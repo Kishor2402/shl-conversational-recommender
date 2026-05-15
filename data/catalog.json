@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Java 8 (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/java-8-new/",
+    "test_type": "K",
+    "skills": [
+      "java",
+      "backend",
+      "programming",
+      "software development",
+      "spring boot"
+    ]
+  },
+  {
+    "name": "OPQ32r",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/occupational-personality-questionnaire-opq/",
+    "test_type": "P",
+    "skills": [
+      "personality",
+      "communication",
+      "teamwork",
+      "leadership",
+      "stakeholder management"
+    ]
+  },
+  {
+    "name": "General Ability Screen",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/general-ability-screen/",
+    "test_type": "A",
+    "skills": [
+      "cognitive",
+      "problem solving",
+      "reasoning",
+      "analytical thinking"
+    ]
+  },
+  {
+    "name": "Core Java Entry Level",
+    "url": "https://www.shl.com/",
+    "test_type": "K",
+    "skills": [
+      "java",
+      "core java",
+      "object oriented programming"
+    ]
+  },
+  {
+    "name": "SQL Server",
+    "url": "https://www.shl.com/",
+    "test_type": "K",
+    "skills": [
+      "sql",
+      "database",
+      "mysql",
+      "queries"
+    ]
+  }
+]
